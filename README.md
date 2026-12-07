@@ -1,5 +1,10 @@
 # Mi Tienda · Plataforma para locales al paso y minimarkets rurales
 
+![Estado](https://img.shields.io/badge/Estado-WIP%20%7C%20En%20desarrollo-D97706?style=for-the-badge)
+
+> [!WARNING]
+> **Proyecto en desarrollo (Work in Progress — WIP):** prototipo experimental en construcción activa, aún no apto para uso en producción. Algunas funcionalidades, migraciones y flujos de sincronización están sujetos a cambios o refactorización.
+
 Control de **insumos, almuerzos, encargos, fiados, caja y ganancias** para locales de carretera y
 minimarkets rurales, con **funcionamiento sin internet** y sincronización automática.
 
